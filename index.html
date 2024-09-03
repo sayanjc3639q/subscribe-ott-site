@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Subscribe - OTT Plans &amp; Bundles</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <header class="navbar">
@@ -14,15 +16,69 @@
       <a href="#order">Order</a>
     </nav>
   </header>
+
   <main>
     <section class="hero">
-      <h1>Premium OTT Subscriptions at Student-Friendly Prices</h1>
-      <p>Instant activation on WhatsApp, private profiles, and 100% warranty across all plans.</p>
+      <span class="pill">Instant WhatsApp Delivery</span>
+      <h1>Premium OTT Subscriptions at Unbeatable Prices</h1>
+      <p>Choose your favorite streaming or music plan, apply a promo code, and activate in minutes.</p>
+      <a href="#plans" class="btn primary">Browse Plans</a>
     </section>
+
     <section id="plans" class="section">
-      <h2>Available Plans</h2>
+      <div class="plans-header">
+        <h2>Subscription Plans</h2>
+        <div class="billing-toggle">
+          <button class="bill-btn active" data-cycle="monthly">Monthly</button>
+          <button class="bill-btn" data-cycle="quarterly">3 Months</button>
+          <button class="bill-btn" data-cycle="yearly">Yearly</button>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="cat-tabs">
+          <button class="cat-btn active" data-cat="all">All</button>
+          <button class="cat-btn" data-cat="video">Video OTT</button>
+          <button class="cat-btn" data-cat="music">Music</button>
+          <button class="cat-btn" data-cat="bundle">Bundles</button>
+        </div>
+        <input type="text" id="planSearch" placeholder="Search platform...">
+      </div>
+
       <div id="plansGrid" class="plans-grid"></div>
     </section>
+
+    <section id="faq" class="section">
+      <h2>Frequently Asked Questions</h2>
+      <div id="faqList" class="faq-list"></div>
+    </section>
+
+    <section id="order" class="section">
+      <h2>Quick Order &amp; WhatsApp Activation</h2>
+      <form name="ott-order" method="POST" data-netlify="true" id="orderForm" class="order-form">
+        <input type="hidden" name="form-name" value="ott-order">
+        <input type="text" id="custName" name="name" placeholder="Your Name" required>
+        <input type="tel" id="custPhone" name="phone" placeholder="WhatsApp Number" required>
+        <select id="planSelect" name="plan"></select>
+        <div class="promo-row">
+          <input type="text" id="promoInput" placeholder="Promo code (try WELCOME10)">
+          <button type="button" id="applyPromoBtn" class="btn outline">Apply</button>
+        </div>
+        <p id="pricePreview" class="price-preview"></p>
+        <div class="form-actions">
+          <button type="submit" class="btn outline">Save Order (Netlify)</button>
+          <button type="button" id="waOrderBtn" class="btn whatsapp">Order on WhatsApp</button>
+        </div>
+        <p id="orderStatus" class="order-status"></p>
+      </form>
+    </section>
   </main>
+
+  <footer class="footer">
+    <p>Subscribe.in &bull; Digital OTT Resell Showcase &bull; Support on WhatsApp</p>
+  </footer>
+
+  <script src="js/plans.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
