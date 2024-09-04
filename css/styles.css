@@ -34,3 +34,36 @@
 .nav-links a:hover {
   color: var(--text);
 }
+
+.hero {
+  max-width: 960px;
+  margin: 40px auto 24px;
+  padding: 48px 24px;
+  text-align: center;
+  background: radial-gradient(circle at top right, rgba(99, 102, 241, 0.2), transparent),
+              linear-gradient(135deg, #111827, #0f172a);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.pill {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fda4af;
+  background-color: rgba(225, 29, 72, 0.16);
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 600px;
+  margin: 0 auto 22px;
+}
