@@ -231,3 +231,36 @@
 .plan-features li {
   margin-bottom: 5px;
 }
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.faq-item {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  cursor: pointer;
+}
+
+.faq-q {
+  font-weight: 600;
+  font-size: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.faq-a {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--muted);
+  display: none;
+}
+
+.faq-item.open .faq-a {
+  display: block;
+}
