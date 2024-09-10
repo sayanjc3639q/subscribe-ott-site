@@ -30,5 +30,21 @@ const OTT_PLANS = [
     popular: false,
     prices: { monthly: 89, quarterly: 229, yearly: 699 },
     features: ["Live Cricket & UCL", "Full HD 1080p", "2 Devices"]
+  },
+  {
+    id: "spotify-ind",
+    name: "Spotify Premium",
+    category: "music",
+    popular: true,
+    prices: { monthly: 59, quarterly: 159, yearly: 499 },
+    features: ["Ad-Free Music", "Offline Downloads", "On Your Own Account"]
+  },
+  {
+    id: "yt-premium",
+    name: "YouTube Premium + Music",
+    category: "music",
+    popular: false,
+    prices: { monthly: 69, quarterly: 179, yearly: 549 },
+    features: ["Ad-Free YouTube", "Background Play", "YouTube Music Included"]
   }
 ];
