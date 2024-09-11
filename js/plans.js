@@ -46,5 +46,21 @@ const OTT_PLANS = [
     popular: false,
     prices: { monthly: 69, quarterly: 179, yearly: 549 },
     features: ["Ad-Free YouTube", "Background Play", "YouTube Music Included"]
+  },
+  {
+    id: "binge-combo",
+    name: "Binge Combo (Netflix + Prime)",
+    category: "bundle",
+    popular: true,
+    prices: { monthly: 199, quarterly: 549, yearly: 1899 },
+    features: ["Netflix 4K + Prime Video", "Private Profiles", "Priority Replacement Support"]
+  },
+  {
+    id: "student-mega",
+    name: "Student All-in-One Pack",
+    category: "bundle",
+    popular: false,
+    prices: { monthly: 249, quarterly: 699, yearly: 2399 },
+    features: ["Netflix + Prime + Spotify", "3 Months Warranty", "24/7 WhatsApp Help"]
   }
 ];
