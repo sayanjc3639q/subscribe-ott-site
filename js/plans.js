@@ -64,3 +64,18 @@ const OTT_PLANS = [
     features: ["Netflix + Prime + Spotify", "3 Months Warranty", "24/7 WhatsApp Help"]
   }
 ];
+
+const OTT_FAQS = [
+  {
+    q: "How fast is activation after payment?",
+    a: "Most orders are activated within 5 to 15 minutes via WhatsApp."
+  },
+  {
+    q: "Do I get a warranty for the full plan duration?",
+    a: "Yes, every plan includes full-term replacement support if any login issue occurs."
+  },
+  {
+    q: "Can I use Spotify or YouTube Premium on my own email?",
+    a: "Yes, music plans are activated via invite on your personal account."
+  }
+];
