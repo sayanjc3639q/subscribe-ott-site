@@ -38,3 +38,12 @@ function renderPlans() {
 }
 
 renderPlans();
+
+billBtns.forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    billBtns.forEach(function (b) { b.classList.remove("active"); });
+    btn.classList.add("active");
+    activeCycle = btn.getAttribute("data-cycle");
+    renderPlans();
+  });
+});
