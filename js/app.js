@@ -47,3 +47,14 @@ billBtns.forEach(function (btn) {
     renderPlans();
   });
 });
+
+catBtns.forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    catBtns.forEach(function (b) { b.classList.remove("active"); });
+    btn.classList.add("active");
+    activeCat = btn.getAttribute("data-cat");
+    renderPlans();
+  });
+});
+
+planSearch.addEventListener("input", renderPlans);
