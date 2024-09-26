@@ -58,3 +58,21 @@ catBtns.forEach(function (btn) {
 });
 
 planSearch.addEventListener("input", renderPlans);
+
+function populateSelect() {
+  planSelect.innerHTML = "";
+  OTT_PLANS.forEach(function (p) {
+    const opt = document.createElement("option");
+    opt.value = p.id;
+    opt.innerText = p.name;
+    planSelect.appendChild(opt);
+  });
+}
+
+function choosePlan(planId) {
+  planSelect.value = planId;
+  updatePricePreview();
+  document.getElementById("order").scrollIntoView({ behavior: "smooth" });
+}
+
+populateSelect();
