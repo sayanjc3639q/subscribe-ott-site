@@ -76,3 +76,41 @@ function choosePlan(planId) {
 }
 
 populateSelect();
+
+const promoInput = document.getElementById("promoInput");
+const applyPromoBtn = document.getElementById("applyPromoBtn");
+const pricePreview = document.getElementById("pricePreview");
+
+let discountPct = 0;
+
+function getSelectedPlan() {
+  return OTT_PLANS.find(function (p) { return p.id === planSelect.value; }) || OTT_PLANS[0];
+}
+
+function getFinalPrice() {
+  const plan = getSelectedPlan();
+  const base = plan.prices[activeCycle];
+  return Math.round(base * (1 - discountPct / 100));
+}
+
+function updatePricePreview() {
+  const plan = getSelectedPlan();
+  const finalPrice = getFinalPrice();
+  pricePreview.innerText =
+    "Selected: " + plan.name + " (" + activeCycle + ") — Rs. " + finalPrice +
+    (discountPct > 0 ? " (" + discountPct + "% OFF applied)" : "");
+}
+
+applyPromoBtn.addEventListener("click", function () {
+  const code = promoInput.value.trim().toUpperCase();
+  if (code === "WELCOME10") {
+    discountPct = 10;
+  } else {
+    discountPct = 0;
+    alert("Invalid promo code. Try WELCOME10.");
+  }
+  updatePricePreview();
+});
+
+planSelect.addEventListener("change", updatePricePreview);
+updatePricePreview();
