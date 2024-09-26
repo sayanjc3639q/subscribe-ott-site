@@ -115,3 +115,16 @@ applyPromoBtn.addEventListener("click", function () {
 
 planSelect.addEventListener("change", updatePricePreview);
 updatePricePreview();
+
+const waOrderBtn = document.getElementById("waOrderBtn");
+const WA_OWNER = "919830099887";
+
+waOrderBtn.addEventListener("click", function () {
+  const name = document.getElementById("custName").value.trim() || "Customer";
+  const plan = getSelectedPlan();
+  const finalPrice = getFinalPrice();
+  const msg =
+    "Hi, I am " + name + ". I want to subscribe to " + plan.name +
+    " (" + activeCycle + ") for Rs. " + finalPrice + ".";
+  window.open("https://wa.me/" + WA_OWNER + "?text=" + encodeURIComponent(msg), "_blank");
+});
