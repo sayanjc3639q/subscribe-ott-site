@@ -45,6 +45,7 @@ billBtns.forEach(function (btn) {
     btn.classList.add("active");
     activeCycle = btn.getAttribute("data-cycle");
     renderPlans();
+    updatePricePreview();
   });
 });
 
