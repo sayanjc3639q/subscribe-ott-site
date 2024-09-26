@@ -128,3 +128,23 @@ waOrderBtn.addEventListener("click", function () {
     " (" + activeCycle + ") for Rs. " + finalPrice + ".";
   window.open("https://wa.me/" + WA_OWNER + "?text=" + encodeURIComponent(msg), "_blank");
 });
+
+const orderForm = document.getElementById("orderForm");
+const orderStatus = document.getElementById("orderStatus");
+
+orderForm.addEventListener("submit", function (e) {
+  e.preventDefault();
+  const formData = new FormData(orderForm);
+  fetch("/", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams(formData).toString()
+  })
+    .then(function () {
+      orderStatus.innerText = "Order saved! Click Order on WhatsApp for instant activation.";
+      orderForm.reset();
+    })
+    .catch(function () {
+      orderStatus.innerText = "Local preview: use Order on WhatsApp to complete.";
+    });
+});
