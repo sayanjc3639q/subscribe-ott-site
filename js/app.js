@@ -35,6 +35,9 @@ function renderPlans() {
 
     plansGrid.appendChild(card);
   });
+  if (plansGrid.children.length === 0) {
+    plansGrid.innerHTML = '<p style="color:var(--muted);">No matching plans found.</p>';
+  }
 }
 
 renderPlans();
