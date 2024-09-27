@@ -148,3 +148,17 @@ orderForm.addEventListener("submit", function (e) {
       orderStatus.innerText = "Local preview: use Order on WhatsApp to complete.";
     });
 });
+
+const faqList = document.getElementById("faqList");
+
+OTT_FAQS.forEach(function (item) {
+  const div = document.createElement("div");
+  div.className = "faq-item";
+  div.innerHTML =
+    '<div class="faq-q"><span>' + item.q + "</span><span>+</span></div>" +
+    '<div class="faq-a">' + item.a + "</div>";
+  div.addEventListener("click", function () {
+    div.classList.toggle("open");
+  });
+  faqList.appendChild(div);
+});
