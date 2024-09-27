@@ -329,3 +329,21 @@
     padding: 12px 16px;
   }
 }
+
+.toast {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  background-color: #1e293b;
+  color: #f8fafc;
+  border: 1px solid var(--indigo);
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  z-index: 90;
+}
+
+.toast.hidden {
+  display: none;
+}
