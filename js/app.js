@@ -165,3 +165,15 @@ OTT_FAQS.forEach(function (item) {
   });
   faqList.appendChild(div);
 });
+
+const toastEl = document.getElementById("toast");
+let toastTimer = null;
+
+function showToast(msg) {
+  toastEl.innerText = msg;
+  toastEl.classList.remove("hidden");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function () {
+    toastEl.classList.add("hidden");
+  }, 2600);
+}
