@@ -109,9 +109,10 @@ applyPromoBtn.addEventListener("click", function () {
   const code = promoInput.value.trim().toUpperCase();
   if (code === "WELCOME10") {
     discountPct = 10;
+    showToast("WELCOME10 applied (10% OFF)");
   } else {
     discountPct = 0;
-    alert("Invalid promo code. Try WELCOME10.");
+    showToast("Invalid promo code");
   }
   updatePricePreview();
 });
