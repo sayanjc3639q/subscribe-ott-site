@@ -75,6 +75,7 @@ function populateSelect() {
 
 function choosePlan(planId) {
   planSelect.value = planId;
+  showToast("Plan selected!");
   updatePricePreview();
   document.getElementById("order").scrollIntoView({ behavior: "smooth" });
 }
