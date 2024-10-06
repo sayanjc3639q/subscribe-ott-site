@@ -28,7 +28,7 @@ function renderPlans() {
       "<div>" +
       '<div class="plan-tag">' + (plan.popular ? "Most Popular" : plan.category) + "</div>" +
       "<h3>" + plan.name + "</h3>" +
-      '<div class="plan-price">Rs. ' + price + "</div>" +
+      '<div class="plan-price">Rs. ' + price + (activeCycle === "yearly" ? ' <span style="font-size:12px;color:#4ade80;">Save 20%</span>' : "") + "</div>" +
       '<ul class="plan-features">' + featHtml + "</ul>" +
       "</div>" +
       '<button class="btn primary" onclick="choosePlan(\x27' + plan.id + '\x27)">Subscribe</button>';
