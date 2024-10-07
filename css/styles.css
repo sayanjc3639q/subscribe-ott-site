@@ -347,3 +347,13 @@
 .toast.hidden {
   display: none;
 }
+
+.trust-strip {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+  font-size: 13px;
+  color: var(--muted);
+}
