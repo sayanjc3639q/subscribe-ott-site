@@ -179,3 +179,9 @@ function showToast(msg) {
     toastEl.classList.add("hidden");
   }, 2600);
 }
+
+document.addEventListener("keydown", function (e) {
+  if (e.key === "Escape") {
+    toastEl.classList.add("hidden");
+  }
+});
