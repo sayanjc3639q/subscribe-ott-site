@@ -357,3 +357,11 @@
   font-size: 13px;
   color: var(--muted);
 }
+
+.btn {
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
