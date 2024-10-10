@@ -8,3 +8,6 @@ An intermediate static OTT subscription showcase site built with HTML, CSS, and 
 - Promo code support (`WELCOME10`) with live price calculation
 - Netlify Forms (`data-netlify="true"`) + WhatsApp order redirect (`wa.me`)
 - Interactive FAQ accordion and toast notifications
+
+## Deployment
+Configured with `netlify.toml` for static hosting on Netlify (and `.nojekyll` for GitHub Pages).
