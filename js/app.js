@@ -185,3 +185,19 @@ document.addEventListener("keydown", function (e) {
     toastEl.classList.add("hidden");
   }
 });
+
+const savedCycle = localStorage.getItem("subscribe_cycle");
+if (savedCycle && ["monthly", "quarterly", "yearly"].indexOf(savedCycle) !== -1) {
+  activeCycle = savedCycle;
+  billBtns.forEach(function (b) {
+    b.classList.toggle("active", b.getAttribute("data-cycle") === activeCycle);
+  });
+  renderPlans();
+  updatePricePreview();
+}
+
+billBtns.forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    localStorage.setItem("subscribe_cycle", activeCycle);
+  });
+});
