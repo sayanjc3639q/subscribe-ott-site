@@ -3,28 +3,97 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Affordable OTT and music subscription plans with instant WhatsApp activation.">
-  <title>Subscribe - OTT Plans &amp; Bundles</title>
+  <meta name="description" content="SUBsCRIBE - Affordable OTT and music subscription plans with instant WhatsApp activation.">
+  <title>SUBsCRIBE - OTT Plans &amp; Bundles</title>
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <header class="navbar">
-    <div class="logo">Subscribe<span>.in</span></div>
-    <nav class="nav-links">
-      <a href="#plans">Plans</a>
+    <a href="#" class="logo-wrap">
+      <span class="tv-icon" aria-hidden="true">S</span>
+      <span class="logo">SUBsCRIBE</span>
+    </a>
+    <button id="menuToggleBtn" class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+    <nav id="navLinks" class="nav-links">
+      <a href="#comboOffer">Combo Offer</a>
+      <a href="#plans">Explore Plans</a>
+      <a href="#lookup">Check Order</a>
       <a href="#faq">FAQ</a>
       <a href="#order">Order</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero">
-      <span class="pill">Instant WhatsApp Delivery</span>
-      <h1>Premium OTT Subscriptions at Unbeatable Prices</h1>
-      <p>Choose your favorite streaming or music plan, apply a promo code, and activate in minutes.</p>
-      <a href="#plans" class="btn primary">Browse Plans</a>
-      <div class="trust-strip"><span>500+ Active Users</span><span>5-Min Delivery</span><span>Full Warranty</span></div>
+    <section id="comboOffer" class="combo-banner-wrap">
+      <div class="combo-banner" onclick="choosePlan('binge-combo')">
+        <div class="combo-left">
+          <div class="watcho-head">
+            <span class="watcho-badge">watcho</span>
+            <strong>WATCHO FLEXI-3</strong>
+          </div>
+          <div class="combo-mini-grid">
+            <span class="ott-mini c-blue">H*</span>
+            <span class="ott-mini c-red">H!</span>
+            <span class="ott-mini c-dark">LG</span>
+            <span class="ott-mini c-purple">LIV</span>
+            <span class="ott-mini c-black">ZEE5</span>
+            <span class="ott-mini c-teal">D+</span>
+          </div>
+        </div>
+        <div class="combo-right">
+          <div class="mega-ribbon">
+            <span>MEGA COMBO OFFER</span>
+            <strong>3 + 16 OTTs</strong>
+          </div>
+          <p class="combo-sub">Choose any 3 of your choice &amp; 16 Base Pack</p>
+          <div class="combo-price-pill">
+            <span class="price-now">@ &#8377;160</span>
+            <span class="price-old">&#8377;229</span>
+          </div>
+          <div class="combo-cta">&gt;&gt; CLICK HERE &lt;&lt;</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ott-showcase">
+      <h2 class="amber-heading">Available OTTs</h2>
+      <div class="ott-marquee">
+        <div class="ott-track" id="ottTrack">
+          <div class="ott-tile t-netflix">N</div>
+          <div class="ott-tile t-hotstar">H*</div>
+          <div class="ott-tile t-prime">prime</div>
+          <div class="ott-tile t-hoichoi">H!</div>
+          <div class="ott-tile t-spotify">Spotify</div>
+          <div class="ott-tile t-zee5">ZEE5</div>
+          <div class="ott-tile t-yt">&#9654;</div>
+          <div class="ott-tile t-sonyliv">SONY liv</div>
+          <div class="ott-tile t-crunchy">CR</div>
+          <div class="ott-tile t-aha">aha</div>
+          <div class="ott-tile t-disc">D+</div>
+          <div class="ott-tile t-netflix">N</div>
+          <div class="ott-tile t-hotstar">H*</div>
+          <div class="ott-tile t-prime">prime</div>
+          <div class="ott-tile t-hoichoi">H!</div>
+          <div class="ott-tile t-spotify">Spotify</div>
+          <div class="ott-tile t-zee5">ZEE5</div>
+          <div class="ott-tile t-yt">&#9654;</div>
+          <div class="ott-tile t-sonyliv">SONY liv</div>
+        </div>
+      </div>
+
+      <div class="explore-cta-wrap">
+        <a href="#plans" class="explore-btn">Explore Plans</a>
+      </div>
+
+      <div id="lookup" class="lookup-box">
+        <label for="lookupPhone" class="lookup-label">If you have already purchased a plan then</label>
+        <div class="lookup-row">
+          <input type="tel" id="lookupPhone" placeholder="7363932735">
+          <button type="button" id="lookupBtn" class="btn outline">Check Status</button>
+        </div>
+        <p id="lookupStatus" class="lookup-status"></p>
+      </div>
     </section>
 
     <section id="plans" class="section">
@@ -77,7 +146,7 @@
   </main>
 
   <footer class="footer">
-    <p>Subscribe.in &bull; Digital OTT Resell Showcase &bull; Support on WhatsApp</p>
+    <p>SUBsCRIBE &bull; Digital OTT Resell Showcase &bull; Support on WhatsApp</p>
   </footer>
 
   <div id="toast" class="toast hidden"></div>
