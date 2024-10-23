@@ -201,3 +201,38 @@ billBtns.forEach(function (btn) {
     localStorage.setItem("subscribe_cycle", activeCycle);
   });
 });
+
+// Hamburger menu toggle
+const menuToggleBtn = document.getElementById("menuToggleBtn");
+const navLinks = document.getElementById("navLinks");
+
+if (menuToggleBtn && navLinks) {
+  menuToggleBtn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    navLinks.classList.toggle("open");
+  });
+
+  document.addEventListener("click", function () {
+    navLinks.classList.remove("open");
+  });
+}
+
+// Existing plan phone lookup
+const lookupBtn = document.getElementById("lookupBtn");
+const lookupPhone = document.getElementById("lookupPhone");
+const lookupStatus = document.getElementById("lookupStatus");
+
+if (lookupBtn) {
+  lookupBtn.addEventListener("click", function () {
+    const phone = lookupPhone.value.trim();
+    if (!phone || phone.length < 10) {
+      lookupStatus.style.color = "#f87171";
+      lookupStatus.innerText = "Please enter a valid 10-digit mobile number.";
+      return;
+    }
+    lookupStatus.style.color = "#4ade80";
+    lookupStatus.innerText =
+      "Checking order for " + phone + "... Need instant help? Message us on WhatsApp!";
+    showToast("Order lookup checked for " + phone);
+  });
+}
