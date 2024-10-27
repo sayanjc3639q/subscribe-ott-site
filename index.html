@@ -9,53 +9,62 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <div class="utility-bar">
-    <div class="utility-inner">
-      <span>Hi! Welcome to <strong>SUBsCRIBE</strong> Marketplace</span>
-      <div class="utility-links">
-        <a href="#/browse">Daily Deals</a>
-        <a href="#/watchlist">Watchlist (<span id="watchCount">0</span>)</a>
-        <a href="#/cart">Cart (<span id="cartCount">0</span>)</a>
+  <div class="sticky-top">
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <span>Hi! Welcome to <strong>SUBsCRIBE</strong> Marketplace</span>
+        <div class="utility-links">
+          <a href="#/browse">Daily Deals</a>
+          <a href="#/support">Customer Support</a>
+          <a href="#/watchlist">Watchlist (<span id="watchCount">0</span>)</a>
+          <a href="#/cart">Cart (<span id="cartCount">0</span>)</a>
+        </div>
       </div>
     </div>
+
+    <header class="ebay-header">
+      <div class="header-inner">
+        <a href="#/" class="ebay-logo" aria-label="SUBsCRIBE Home">
+          <span class="l-red">S</span><span class="l-blue">U</span><span class="l-yellow">B</span><span class="l-green">s</span><span class="l-dark">CRIBE</span>
+        </a>
+
+        <form id="globalSearchForm" class="search-bar">
+          <input type="text" id="globalSearchInput" aria-label="Search for subscriptions" placeholder="Search for Netflix, Spotify, Prime, Bundles...">
+          <select id="globalCatSelect" aria-label="Category">
+            <option value="all">All Categories</option>
+            <option value="video">Video Streaming</option>
+            <option value="music">Music</option>
+            <option value="gaming">Gaming</option>
+            <option value="bundle">Combo Bundles</option>
+          </select>
+          <button type="submit" class="search-btn">Search</button>
+        </form>
+      </div>
+
+      <nav class="cat-nav">
+        <div class="cat-nav-inner">
+          <a href="#/" data-route="/">Home</a>
+          <a href="#/browse?cat=video" data-route="video">Video Streaming</a>
+          <a href="#/browse?cat=music" data-route="music">Music</a>
+          <a href="#/browse?cat=gaming" data-route="gaming">Gaming</a>
+          <a href="#/browse?cat=bundle" data-route="bundle">Combo Bundles</a>
+          <a href="#/watchlist" data-route="/watchlist">Watchlist</a>
+          <a href="#/cart" data-route="/cart">Cart</a>
+          <a href="#/support" data-route="/support">Customer Support</a>
+          <a href="#/terms" data-route="/terms">Terms &amp; Conditions</a>
+        </div>
+      </nav>
+    </header>
   </div>
-
-  <header class="ebay-header">
-    <div class="header-inner">
-      <a href="#/" class="ebay-logo" aria-label="SUBsCRIBE Home">
-        <span class="l-red">S</span><span class="l-blue">U</span><span class="l-yellow">B</span><span class="l-green">s</span><span class="l-dark">CRIBE</span>
-      </a>
-
-      <form id="globalSearchForm" class="search-bar">
-        <input type="text" id="globalSearchInput" aria-label="Search for subscriptions" placeholder="Search for Netflix, Spotify, Prime, Bundles...">
-        <select id="globalCatSelect" aria-label="Category">
-          <option value="all">All Categories</option>
-          <option value="video">Video Streaming</option>
-          <option value="music">Music</option>
-          <option value="gaming">Gaming</option>
-          <option value="bundle">Combo Bundles</option>
-        </select>
-        <button type="submit" class="search-btn">Search</button>
-      </form>
-    </div>
-
-    <nav class="cat-nav">
-      <div class="cat-nav-inner">
-        <a href="#/" data-route="/">Home</a>
-        <a href="#/browse?cat=video" data-route="video">Video Streaming</a>
-        <a href="#/browse?cat=music" data-route="music">Music</a>
-        <a href="#/browse?cat=gaming" data-route="gaming">Gaming</a>
-        <a href="#/browse?cat=bundle" data-route="bundle">Combo Bundles</a>
-        <a href="#/watchlist" data-route="/watchlist">Watchlist</a>
-        <a href="#/cart" data-route="/cart">Cart &amp; Checkout</a>
-      </div>
-    </nav>
-  </header>
 
   <main id="appView" class="container"></main>
 
   <footer class="footer">
-    <p>SUBsCRIBE Marketplace &bull; Digital OTT Subscriptions &bull; Instant WhatsApp Delivery</p>
+    <p>
+      SUBsCRIBE Marketplace &bull; Orders placed via WhatsApp &bull;
+      <a href="#/support">Customer Support</a> &bull;
+      <a href="#/terms">Terms &amp; Conditions</a>
+    </p>
   </footer>
 
   <!-- Static form hint for Netlify Forms -->

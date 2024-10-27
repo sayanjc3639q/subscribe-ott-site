@@ -1,5 +1,17 @@
+/* Full-width Sticky Navbar */
+.sticky-top {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 60;
+  background-color: var(--surface);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
 /* eBay Utility Bar */
 .utility-bar {
+  width: 100%;
   background-color: var(--surface);
   border-bottom: 1px solid var(--border);
   font-size: 12px;
@@ -451,9 +463,52 @@
   display: none;
 }
 
+.terms-box h3 {
+  font-size: 16px;
+  margin: 14px 0 6px;
+}
+
+.terms-box p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
 @media (max-width: 780px) {
   .detail-card,
   .cart-layout {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-inner {
+    padding: 10px 12px;
+    gap: 10px;
+  }
+  .search-bar {
+    flex-wrap: wrap;
+    gap: 6px;
+    min-width: 100%;
+  }
+  .search-bar input {
+    border-right: 2px solid #191919;
+    min-width: 100%;
+  }
+  .search-bar select {
+    flex: 1;
+    border-left: 2px solid #191919;
+  }
+  .search-btn {
+    margin-left: 0;
+  }
+  .hero-banner {
+    padding: 24px 18px;
+  }
+  .hero-banner h1 {
+    font-size: 24px;
+  }
+  .cart-row {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
