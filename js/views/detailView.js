@@ -1,5 +1,7 @@
 import { LISTINGS } from "../data/listings.js";
-import { store } from "../state/store.js";
+import { store, showToast } from "../state/store.js";
+
+const WA_OWNER = "919830099887";
 
 export function renderDetailView(container, itemId) {
   const item = LISTINGS.find((x) => x.id === itemId);
@@ -24,17 +26,21 @@ export function renderDetailView(container, itemId) {
         <p style="font-size:14px;">${item.description}</p>
         <ul class="detail-features">${featHtml}</ul>
         <div class="detail-actions">
-          <button id="buyNowBtn" class="btn primary">Buy It Now</button>
-          <button id="addCartBtn" class="btn outline">Add to Cart</button>
+          <button id="buyNowWaBtn" class="btn whatsapp">Order via WhatsApp</button>
+          <button id="addCartBtn" class="btn primary">Add to Cart</button>
           <button id="watchBtn" class="btn outline">${watched ? "Remove Watchlist" : "Add to Watchlist"}</button>
         </div>
+        <p style="font-size:12px;color:var(--muted);margin-top:12px;">
+          Orders are placed via WhatsApp. See <a href="#/terms">Terms &amp; Conditions</a>.
+        </p>
       </div>
     </div>
   `;
 
-  container.querySelector("#buyNowBtn").addEventListener("click", () => {
-    store.addToCart(item.id);
-    window.location.hash = "#/cart";
+  container.querySelector("#buyNowWaBtn").addEventListener("click", () => {
+    const msg = `Hi, I want to place an order on SUBsCRIBE:\nItem: ${item.title}\nPrice: Rs. ${item.price}`;
+    window.open(`https://wa.me/${WA_OWNER}?text=${encodeURIComponent(msg)}`, "_blank");
+    showToast("Redirecting to WhatsApp...");
   });
 
   container.querySelector("#addCartBtn").addEventListener("click", () => {

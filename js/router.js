@@ -3,6 +3,8 @@ import { renderBrowseView } from "./views/browseView.js";
 import { renderDetailView } from "./views/detailView.js";
 import { renderCartView } from "./views/cartView.js";
 import { renderWatchlistView } from "./views/watchlistView.js";
+import { renderSupportView } from "./views/supportView.js";
+import { renderTermsView } from "./views/termsView.js";
 
 export function handleRoute() {
   const appView = document.getElementById("appView");
@@ -24,6 +26,10 @@ export function handleRoute() {
     renderCartView(appView);
   } else if (path === "/watchlist") {
     renderWatchlistView(appView);
+  } else if (path === "/support") {
+    renderSupportView(appView);
+  } else if (path === "/terms") {
+    renderTermsView(appView);
   } else {
     renderHomeView(appView);
   }
